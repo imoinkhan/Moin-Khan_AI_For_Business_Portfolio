@@ -1,6 +1,6 @@
 # Applied AI Solutions for Business and Technology<br>
 
-**Moin Khan**<br>
+**Moin Khan Patan**<br>
 
 ## Reflection
 
